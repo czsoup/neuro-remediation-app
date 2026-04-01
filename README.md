@@ -1,4 +1,5 @@
 # Application de Remédiation Cognitive (MVP Streamlit)
+https://neurofocus.streamlit.app/
 
 Ce projet est un MVP Streamlit qui :
 - visualise une **charge cognitive estimée** (simulation) liée au scrolling,
