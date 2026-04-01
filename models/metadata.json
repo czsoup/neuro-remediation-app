@@ -1,0 +1,27 @@
+{
+  "features": [
+    "Age",
+    "Gender",
+    "Academic_Level",
+    "Country",
+    "Avg_Daily_Usage_Hours",
+    "Most_Used_Platform",
+    "Sleep_Hours_Per_Night",
+    "Mental_Health_Score",
+    "Relationship_Status",
+    "Conflicts_Over_Social_Media"
+  ],
+  "targets": {
+    "regression": "Addicted_Score",
+    "classification": "Affects_Academic_Performance"
+  },
+  "created_at_utc": "2026-04-01T17:37:14.249810+00:00",
+  "python": "3.11",
+  "label_mapping": {
+    "Affects_Academic_Performance": {
+      "No": 0,
+      "Yes": 1
+    }
+  },
+  "notes": "Pipelines Scikit-Learn avec preprocessing intégré (anti data leakage)."
+}
