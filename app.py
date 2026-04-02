@@ -45,7 +45,7 @@ def load_models(_mtime: float = 0.0):
 
 st.set_page_config(
     page_title="Remédiation Cognitive",
-    page_icon="🧠",
+    page_icon=":material/neurology:",
     layout="wide",
 )
 _load_css()
@@ -59,10 +59,10 @@ start_or_continue_session()
 
 pg = st.navigation(
     [
-        st.Page("pages/1_Dashboard_Bilan_Cognitif.py", title="Dashboard",    icon="📊", default=True),
-        st.Page("pages/2_Neuro_Breaker_Pause.py",      title="Neuro-Breaker", icon="⏸️"),
-        st.Page("pages/3_Prediction_Test_Risque.py",   title="Prédiction",   icon="🧪"),
-        st.Page("pages/4_Modele_IA.py",                title="Modèle IA",    icon="🤖"),
+        st.Page("pages/1_Dashboard_Bilan_Cognitif.py", title="Dashboard",    icon=":material/dashboard:", default=True),
+        st.Page("pages/2_Neuro_Breaker_Pause.py",      title="Neuro-Breaker", icon=":material/pause_circle:"),
+        st.Page("pages/3_Prediction_Test_Risque.py",   title="Prédiction",   icon=":material/science:"),
+        st.Page("pages/4_Modele_IA.py",                title="Modèle IA",    icon=":material/smart_toy:"),
     ]
 )
 pg.run()

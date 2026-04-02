@@ -6,7 +6,7 @@ from src.ml.predict import predict_from_form
 
 
 def main() -> None:
-    st.title("🧪 Testeur de Risque — Prédictions IA")
+    st.title(":material/science: Testeur de Risque — Prédictions IA")
     st.caption("Notre moteur prédictif s'appuie sur une double modélisation en synergie : un modèle de régression qui évalue précisément la sévérité de la dépendance sur une échelle de 1 à 10, couplé à un modèle de classification qui traduit les habitudes de l'étudiant en une alerte binaire claire sur le risque de décrochage académique.")
 
     clf = st.session_state.get("ml_classifier")

@@ -57,7 +57,7 @@ def main() -> None:
     break_state = update_blocking()
 
     if not break_state.is_blocked:
-        st.title("⏸️ Neuro-Breaker — Pause")
+        st.title(":material/pause_circle: Neuro-Breaker — Pause")
         st.success("Aucune pause active. Va sur le Dashboard et simule > 10 min.")
         st.stop()
 

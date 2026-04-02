@@ -132,7 +132,7 @@ def main() -> None:
     r2       = reg_m.get("cv_r2_mean",        0.0)
     r2_hold  = reg_m.get("holdout_r2",        0.0)
 
-    tab1, tab2, tab3 = st.tabs(["📊  Performance", "🔍  Explicabilité", "🏗️  Pipeline"])
+    tab1, tab2, tab3 = st.tabs([":material/dashboard: Performance", ":material/visibility: Explicabilité", ":material/build: Pipeline"])
 
     # ── TAB 1 : PERFORMANCE ──────────────────────────────────────────────────
     with tab1:
